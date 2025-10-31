@@ -1,0 +1,6 @@
+D:\пук пук 1\Програмирование\biba_and_boba\biba_and_boba\x64\Debug\biba_and_boba.vcxproj.AssemblyReference.cache
+D:\пук пук 1\Програмирование\biba_and_boba\biba_and_boba\x64\Debug\bibaandboba.MyForm.resources
+D:\пук пук 1\Програмирование\biba_and_boba\biba_and_boba\x64\Debug\biba_and_boba.vcxproj.GenerateResource.cache
+D:\пук пук 1\Програмирование\biba_and_boba\Stakan_programing_laba\biba_and_boba\x64\Debug\biba_and_boba.vcxproj.AssemblyReference.cache
+D:\пук пук 1\Програмирование\biba_and_boba\Stakan_programing_laba\biba_and_boba\x64\Debug\bibaandboba.MyForm.resources
+D:\пук пук 1\Програмирование\biba_and_boba\Stakan_programing_laba\biba_and_boba\x64\Debug\biba_and_boba.vcxproj.GenerateResource.cache
